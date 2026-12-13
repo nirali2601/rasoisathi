@@ -84,6 +84,9 @@ Open:
 
 Both local and GitHub Pages runs use the shared Render API and the same account database:
 `https://rasoisathi.onrender.com/api`.
+The local Angular dev-server proxy also forwards `/api` requests to Render, so older
+local bundles and the deployed site use the same users, favorites, and search history.
+Restart `npm run client` after changing the proxy configuration.
 
 For separate terminals:
 
