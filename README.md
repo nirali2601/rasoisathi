@@ -82,6 +82,9 @@ Open:
 - Frontend: http://localhost:4200
 - Backend health check: http://localhost:4000/api/health
 
+Both local and GitHub Pages runs use the shared Render API and the same account database:
+`https://rasoisathi.onrender.com/api`.
+
 For separate terminals:
 
 ```bash

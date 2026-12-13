@@ -27,6 +27,7 @@ The recommended architecture is:
    - `JWT_SECRET` → *A long, secure random string (e.g. your own custom secret key)*
    - `NODE_ENV` → `production`
    - `CLIENT_URL` → `https://nirali2601.github.io` (or your Vercel URL if deploying there)
+   - `DATABASE_PATH` → `/var/data/rasoisathi.sqlite` (only if a Render persistent disk is attached)
 6. Click **Deploy Web Service**.
 
 > [!WARNING]
