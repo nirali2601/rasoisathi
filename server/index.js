@@ -10,6 +10,7 @@ const { z } = require('zod');
 const db = require('./db');
 
 const app = express();
+app.set('trust proxy', 1);
 const PORT = process.env.PORT || 4000;
 const JWT_SECRET = process.env.JWT_SECRET || 'rasoisathi-dev-secret';
 const MEALDB = process.env.MEALDB_BASE || 'https://www.themealdb.com/api/json/v1/1';
